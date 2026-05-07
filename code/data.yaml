@@ -1,0 +1,16 @@
+# 数据集根目录（和你的路径完全匹配）
+path: E:\yolo\yolov8-try\new_data
+
+# 训练集/验证集路径（相对根目录，固定写法）
+train: images/train
+val: images/val
+
+# 类别数量（人+篮球+篮球框=3类）
+nc: 3
+
+# 类别名（必须和你标注时的标签名完全一致！）
+# 注意：标签名要小写、无空格，和标注txt里的类别ID对应
+names:
+  0: person        # 类别0：人（标注时的标签名）
+  1: basketball    # 类别1：篮球（标注时的标签名）
+  2: basket  # 类别2：篮球框（标注时的标签名，若你标的是"hoop"就改成hoop）
